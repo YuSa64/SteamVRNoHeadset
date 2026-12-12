@@ -58,7 +58,7 @@ English summary is [below](#english).
 - **Headset Window는 없앨 수 없습니다.** 널 드라이버는 화면을 데스크톱 창으로 띄우게 되어 있고, 끄는 설정이 없습니다. 화면 밖으로 옮기는 것도 SteamVR이 받아 주지 않습니다. 그래서 1픽셀 점으로 줄여 둡니다. 작업 표시줄과 Alt+Tab에는 계속 보입니다.
 - SteamVR이 실행 중일 때는 설정을 바꿀 수 없습니다. SteamVR이 종료하면서 설정 파일을 다시 쓰기 때문입니다.
 - Windows 전용입니다.
-- SteamVR 2.19.6, Windows 11에서 확인했습니다.
+- SteamVR 2.19.6과 2.19.7, Windows 11에서 확인했습니다.
 
 ## 직접 빌드
 
